@@ -1,0 +1,30 @@
+# Web framework
+fastapi==0.115.5
+uvicorn[standard]==0.32.1
+
+# Database
+sqlalchemy[asyncio]==2.0.36
+aiomysql==0.2.0
+pymysql==1.1.1
+alembic==1.14.0
+
+# Validation & settings
+pydantic==2.10.3
+pydantic-settings==2.6.1
+
+# Auth
+python-jose[cryptography]==3.3.0
+python-multipart==0.0.18
+cryptography==43.0.3
+
+# HTTP client (channel service calls + OAuth)
+httpx==0.28.1
+
+# AI
+google-generativeai==0.8.3
+
+# Seed data
+faker==33.1.0
+
+# Utilities
+python-dotenv==1.0.1
